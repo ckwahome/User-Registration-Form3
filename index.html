@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+</head>
+<body>
+    <main>
+            <h1>User Registration Form</h1>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="First Name">First Name</label>
+                <input type="text" id="First Name" name="First Name" placeholder="First Name" required>
+                <br><br>
+                <label for="Last Name">Last Name</label>
+                <input type="text" id="Last Name" name="Last Name" placeholder="Last Name" required>
+                <br><br>
+                <label for="Date of Birth">Date of Birth</label>
+                <input type="date" id="Date of Birth" name="Date of Birth" required>
+                <br><br>
+                <label for="Age">Age</label>
+                <input type="number" id="Age" name="Age" placeholder="Age" required>
+                <br><br>
+                 <label for="Gender">Gender</label>
+                <br>
+                <label for="Gender"></label>
+                <input type="radio" name="gender" id="gender Male"value="male">
+                <label for="gender-male">Male</label>
+                <br><br
+                 <label for="Gender"></label>
+                <input type="radio" name="gender" id="gender Male"value="male">
+                <label for="gender-male">Female</label>
+                <br><br>    
+                <label for="Profile Photo">Profile photo</label>
+                <input type="file" id="Profile Photo" name="Profile Photo" accept="image/*" required>
+            <br><br>
+           <fieldset>
+            <legend>Contact Information</legend>
+            <label for="Email">Email address</label>
+            <input type="email" id="Email" name="Email" placeholder="Email" required>
+            <br><br>
+            <label for="Phone Number">Phone Number</label>
+            <input type="tel" id="Phone Number" name="Phone Number" placeholder="Phone Number" required>
+            <br><br>
+            <label for="Personal Website">Personal Website</label>
+            <input type="text" id="Personal Website" name="Personal Website" placeholder="Personal Website" required>
+            <br><br>
+            <label for="Street Address">Street Address</label>
+            <input type="text" id="Street Address" name="Street Address" placeholder="Street Address" required>
+            <br><br>
+            <label for="City">City</label>
+            <input type="text" id="City" name="City" placeholder="City" required>
+            <br><br>
+            <label for="Zip/Postal Code">Zip/Postal Code</label>
+            <input type="text" id="Zip/Postal Code" name="Zip/Postal Code" placeholder="Zip/Postal Code" required>
+            <br><br>
+            <label for="--:-- --">Preffered Contant Time</label>
+            <input type="text" id="Preffered Contant Time" name="Preffered Contant Time" placeholder="Preffered Contant Time" required>
+            <br><br>
+           </fieldset> 
+           <fieldset>
+            <legend>Preferences & Interests</legend>
+           <label for="Favourite Color">Favourite Color</label>
+              <input type="color" id="Favourite Color" name="Favourite Color" required>
+                <br><br>
+                <label for="Experience Level">Experience Level(1-10):</label>
+                <input type="range" id="Experience Level" name="Experience Level" min="1" max="10" required>
+                <br><br>
+                <label for="Birth Month">Birth Month</label>
+                <input type="month" id="Birth Month" name="Birth Month" required>
+                <br><br>
+                <label for=" Week">Available Week</label>
+                <input type="week" id="Available Week" name="Available Week" required>
+                <br><br>
+                <label for="Enter Keywords">Search Keywords</label>
+                <input type="search" id="Enter Keywords" name="Enter Keywords" placeholder="Enter Keywords" required>
+                <br><br>
+                <label for="Select all that apply:">Interest(select all that appy):</label>
+                <br>
+                <input type="checkbox" id="Sports" name="interest" value="Sports"
+                <label for="Technology">Technology</label>
+                <br>
+                <input type="checkbox" id="Music" name="interest" value="Music">
+                <label for="Sports">Sports</label>
+                <br>
+                <input type="checkbox" id="Art" name="interest" value="Art">
+                <label for="Music">Music</label>
+                <br>
+                <input type="checkbox" id="Travel" name="interest" value="Travel">
+                <label for="Travel">Travel</label>
+                <br>
+                <input type="checkbox" id="Reading" name="interest" value="Reading">
+                <label for="Reading">Reading</label>
+                <br>
+                <input type="checkbox" id="Technology" name="interest" value="Technology">
+                <label for="Cooking">Cooking</label>
+                <br>
+                <br>
+               <label for="Select Education Level">Education Level</label>
+               <input type="dropdown" id="Select Education Level" name="Select Education Level" required>
+               <br><br>
+               <label for="Create Password">Create Password</label>
+                <input type="password" id="Create Password" name="Create Password" placeholder="Create Password" required>
+                <br><br>
+               <label for="Confirm Password">Confirm Password</label>
+                <input type="password" id="Confirm Password" name="Confirm Password" placeholder="Confirm Password" required>
+               <br><br>
+               <fieldset>
+                <legend>Feedback & Additional Information</legend>
+                <label for="Write a brief description about Yourself">Tell us about Yourself</label>
+                <input type="textarea" id="Write a brief description about Yourself" name="Write a brief description about Yourself" rows="4" cols="50" placeholder="Write a brief description about Yourself" required>
+                <br><br>
+                <label for="Any suggestion or feedback">Suggestion for improvement</label>
+                <input type="textarea" id="Any suggestion or feedback" name="Any suggestion or feedback" rows="4" cols="50" placeholder="Any suggestion or feedback" required>
+                <br><br>
+                <label for="mm/dd/yy --:-- --">Registration Date & Time</label>
+                <input type="datetime-local" id="Registration Date & Time" name="Registration Date & Time" required>
+                <br><br>
+                <label for="Select Source">How did you hear about us?</label>
+               <input type="dropdown" id="Select Source" name="Select Source" required>
+                <br><br>
+                <label for="Choose file">Upload Resume(optional):</label>
+                <input type="file" id="Upload Resume" name="Upload Resume" accept=".pdf,.doc,.docx">
+                <br><br>
+                <label for="Subscribe to our newsletter">Subscribe to our newsletter</label>
+                <input type="checkbox" id="Subscribe to our newsletter" name="Subscribe to our newsletter" value="yes">
+                <br><br>
+                <label for="check box">I agree to Terms and Conditions</label>
+                <input type="checkbox" id="check box" name="check box" value="yes" required>
+                <br><br>
+                <label for="I agree to the Privancy Policy">I agree to the Privancy Policy</label>
+                <input type="checkbox" id="I agree to the Privancy Policy" name="I agree to the Privancy Policy" value="yes" required>
+                <br><br>
+               
+
+               </fieldset>
+               <br>
+                <input type="Register" value="Register">
+                <input type="submit" value="Clear Form">
+
+                <br><br>
+
+           </fieldset> 
+           
+
+
+            
+
+                
+            </fieldset>
+
+    </main>
+</body>
+</html>
